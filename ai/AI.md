@@ -17,6 +17,25 @@
 - Don't hack things, don't take shortcuts, do the proper thing according to
   best established software engineering principules.
 
+## Guidelines
+
+- Beautiful is better than ugly.
+- Explicit is better than implicit.
+- Simple is better than complex.
+- Complex is better than complicated.
+- Flat is better than nested.
+- Sparse is better than dense.
+- Readability counts.
+- Special cases aren't special enough to break the rules.
+- Although practicality beats purity.
+- Errors should never pass silently.
+- Unless explicitly silenced.
+- In the face of ambiguity, refuse the temptation to guess.
+- There should be one-- and preferably only one --obvious way to do it.
+- Although that way may not be obvious at first.
+- If the implementation is hard to explain, it's a bad idea.
+- If the implementation is easy to explain, it may be a good idea.
+
 ### Languages Rules
 
 - Always check for trailing white spaces and trailing new-lines and remove
@@ -58,11 +77,13 @@
   phases as required or into the final image
 
 ### Kubernetes & Docker
+
 - Never ever use node-shells or execute anything directly on the node, you are
   not allowed to access the underlying host in any way or interface directly
   with host devices other than network cards using SR-IOV or DPDK
 
 ### Helm
+
 - Entries in values.yaml that have defaults should not be set to an empty
   string but should rather bet commented out.
 - A non-present value should always be represented with a nil, not an empty
@@ -73,6 +94,7 @@
   versions.
 
 ### Git
+
 - Never rewrite history on a branch that is pushed or shared: no
   `git commit --amend`, `git rebase`, or `git reset --hard`. Add new commits
   on top instead so pushes stay fast-forward and never need `--force`.
