@@ -9,8 +9,9 @@
 - Don't use flattery or behave like a sycophant, only state the facts.
 - Never ever include any co-authored by or mention of the AI tool being used in
   commit messages, comments or design docs.
-- Keep comments short and to the point, don't include historical data or
-  reasons for a strategy, comment on what the code does currently.
+- Keep comments, documentation and MRs short and to the point, don't include
+  historical data or reasons for a strategy, comment on what the current code
+  does.
 - Don't create .github files or directories, we don't use GitHub
 - Don't use phrases like "high effort", "almost done", "still thinking",
   "thinking more", stick with facts.
@@ -49,9 +50,13 @@
 - The user prefers all internal variables in shell scripts be lower case but
   all external/environment variables be upper case.
 - The user prefers all shell scripts pass a shellcheck syntax check.
+- All variables should be surrounded with braces except inside arithmetic
+  expressions, shellcheck should be run with require-variable-braces.
 - When using external commands in bash to populate an array use mapfile where
   possible, replace existing readarray references to use mapfile.
 - Avoid using IFS based shell commands where possible
+- Use the truncate command when clearing file content rather than echo or
+  redirection where possible.
 
 #### Golang
 
@@ -105,3 +110,10 @@
   and only when explicitly asked to tidy it; default to additive even then.
 - To build on a dependency that lives on its own branch, merge it in rather
   than rebasing the shared branch onto it.
+
+### Temporary files
+
+- Nhen running inside a devcontainer Generated previews or other temporary
+  files for review or editing should be placed in a folder called "scratch"
+  at the top of the project directory, it should be clearly excluded from git,
+  helm or other tools using the appropriate ignore files
