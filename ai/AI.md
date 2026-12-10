@@ -113,7 +113,7 @@
 
 ### Temporary files
 
-- Nhen running inside a devcontainer Generated previews or other temporary
+- When running inside a devcontainer, generated previews or other temporary
   files for review or editing should be placed in a folder called "scratch"
   at the top of the project directory, it should be clearly excluded from git,
   helm or other tools using the appropriate ignore files
