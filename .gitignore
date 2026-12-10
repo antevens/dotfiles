@@ -44,6 +44,7 @@ Thumbs.db
 *.tmp
 *.temp
 tmp/
+.uuid
 
 # Potentially dangerous files #
 ###############################
